@@ -1,72 +1,41 @@
-# Personal Portfolio Website
-https://alsonlhy.github.io/personal-website/ 
+# Alson Lam's portfolio
 
-A modern, responsive portfolio website built with HTML, CSS, and JavaScript.
+https://alsonlhy.github.io/personal-website/
 
-## Features
+A single-page portfolio in plain HTML, CSS and JavaScript. There is no build step and no third-party script, font or icon service. The only outside request is the contact form, which posts to [Web3Forms](https://web3forms.com/).
 
-- 📱 Fully responsive design
-- 🎨 Modern UI with smooth transitions
-- 🔗 Social media integration
-- 📝 Contact form with Web3Forms integration
-- 📂 Project showcase with Swiper.js
-- 🏆 Certificates display
-- 💼 Professional timeline
-- 🛠️ Skills section with icon animations
+## What's on the site
 
-## Technologies Used
+- `index.html` is the portfolio: skills, experience, education, projects, leadership, certificates and contact.
+- `projects/` has one page per project, linked from the project cards:
+  - **HDB resale price predictor**: my [HDB regression model](https://github.com/alsonlhy/HDB-Resale-Analysis) running in the browser.
+  - **Singapore CPI analysis**: hawker prices from 2014 to 2024, from my [CPI project](https://github.com/alsonlhy/singapore-cpi-dashboard).
 
-- HTML5
-- CSS3
-- JavaScript
-- Font Awesome Icons
-- Boxicons
-- Devicon
-- Web3Forms API
-- Swiper.js
+## Files
 
-## Sections
+| File | What it holds |
+| --- | --- |
+| `index.html` | The main page and its text |
+| `projects/` | The project pages |
+| `styles.css` | Colours (at the top, in `:root`), type and layout |
+| `js/site.js` | Skyline drawing, menu and contact form |
+| `js/projects.js` | The demos on the project pages |
+| `js/data.js` | Model coefficients and hawker prices |
+| `fonts/` | Anybody and Hanken Grotesk, with their licences |
+| `cv/cv.html` | CV page, and the source for `cv/Alson_Lam_CV.pdf` |
 
-1. **About** - Personal introduction and CV download
-2. **Milestones** - Education and work experience timeline
-3. **Projects** - Showcase of personal projects
-4. **Certificates** - Display of professional certifications
-5. **Skills** - Technical skills with animated icons
-6. **Contact** - Contact form with success popup
+## Run it locally
 
-## Setup
-
-1. Clone the repository
 ```bash
-git clone https://github.com/alsonlhy/portfolio-website-portfolio.git
+python3 -m http.server 8000
 ```
 
-2. Replace the Web3Forms access key in `website.html`:
-```html
-<input type="hidden" name="access_key" value="YOUR_ACCESS_KEY">
-```
+Then open http://localhost:8000.
 
-3. Update personal information:
-- Replace images in the `images/` directory
-- Update text content in `website.html`
-- Modify color scheme in `styles.css`
+## Update it
 
-## CSS Color Scheme
-
-```css
-:root {
-    --primary-color: #588061;
-    --secondary-color: #dd9f70;
-    --background-color: seashell;
-    --text-color: #5f4b3a;
-    --card-color: #F5E6CC;
-}
-```
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## Contact
-
-Alson Lam - [LinkedIn](https://www.linkedin.com/in/alsonlam/) - [GitHub](https://github.com/alsonlam)
+- **Text**: edit `index.html`.
+- **Colours**: change the variables at the top of `styles.css`.
+- **HDB model**: after retraining, copy the new intercept and coefficients into `js/data.js`.
+- **New project**: copy an `<li>` in the Projects section of `index.html`, then change the image, text and links.
+- **Contact form**: replace the Web3Forms `access_key` in `index.html`.

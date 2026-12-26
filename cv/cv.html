@@ -48,8 +48,13 @@
     /* On-screen viewer only: toolbar + paper sheet. Hidden when printing to PDF. */
     .toolbar { display: none; }
     @media screen {
-        html { background: #e9e4dc; }
-        body { padding: 72px 16px 40px; }
+        @font-face {
+            font-family: 'Hanken Grotesk';
+            src: url(../fonts/hanken-grotesk.woff2) format('woff2');
+            font-weight: 100 900;
+        }
+        html { background: #9fd3f2; }
+        body { padding: 96px 16px 56px; }
         .toolbar {
             display: flex;
             justify-content: space-between;
@@ -57,30 +62,27 @@
             gap: 12px;
             position: fixed;
             top: 0; left: 0; right: 0;
-            height: 56px;
-            padding: 0 max(16px, 4%);
-            background: rgba(191, 214, 196, 0.95);
-            backdrop-filter: blur(5px);
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            height: 64px;
+            padding: 0 max(24px, calc((100vw - 1240px) / 2));
+            background: #9fd3f2;
             z-index: 10;
-            font-size: 14px;
+            font: 600 17px 'Hanken Grotesk', system-ui, sans-serif;
         }
-        .toolbar a { text-decoration: none; font-weight: 600; }
-        .toolbar .back { color: #1a1c20; }
+        .toolbar a { color: #14204a; text-decoration-thickness: 2px; text-underline-offset: 0.2em; }
         .toolbar .download {
-            background: #588061;
+            background: #14204a;
             color: #fff;
-            padding: 8px 16px;
-            border-radius: 6px;
-            transition: box-shadow 0.2s ease;
+            padding: 9px 16px;
+            border-radius: 4px;
+            text-decoration: none;
         }
-        .toolbar .download:hover { box-shadow: 0 0 16px #588061; }
+        .toolbar .download:hover { background: #a92a17; }
+        .toolbar a:focus-visible { outline: 3px solid #14204a; outline-offset: 3px; }
         .sheet {
             background: #fff;
             max-width: 210mm;
             margin: 0 auto;
             padding: 11mm 14mm;
-            box-shadow: 0 6px 24px rgba(0, 0, 0, 0.12);
         }
         @media (max-width: 600px) {
             body { font-size: 8.2pt; }
@@ -95,7 +97,7 @@
 <body>
 
 <nav class="toolbar">
-    <a class="back" href="../index.html">&larr; Back to site</a>
+    <a class="back" href="../index.html">Back to site</a>
     <a class="download" href="Alson_Lam_CV.pdf" download="Alson_Lam_CV.pdf">Download PDF</a>
 </nav>
 
