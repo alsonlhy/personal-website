@@ -1,254 +1,593 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-SG">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Alson Lam | Information Systems at SMU</title>
-    <meta name="description" content="Alson Lam, Information Systems undergraduate at SMU. Data analytics, machine learning and web development, with a biomedical science background.">
-    <meta name="theme-color" content="#9fd3f2">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Alson Lam">
-    <meta property="og:description" content="Information Systems undergraduate at SMU working with data analytics, machine learning and web development.">
-    <meta property="og:url" content="https://alsonlhy.github.io/personal-website/">
-    <meta property="og:image" content="https://alsonlhy.github.io/personal-website/images/alt%20personal%20picture.jpg">
-    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-    <link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="preload" href="fonts/hanken-grotesk.woff2" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="styles.css">
-    <noscript><style>.skyline { visibility: hidden; }</style></noscript>
-    <script src="js/site.js" defer></script>
-</head>
-<body>
-    <a class="skip-link" href="#main">Skip to content</a>
-
-    <header class="site-nav" id="top">
-        <a class="site-name" href="#top">Alson Lam</a>
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
-        <nav id="nav-links" aria-label="Main">
-            <a href="#skills">Skills</a>
-            <a href="#experience">Experience</a>
-            <a href="#projects">Projects</a>
-            <a href="#leadership">Leadership</a>
-            <a href="#certificates">Certificates</a>
-            <a href="#contact">Contact</a>
-            <a class="nav-cv" href="cv/cv.html">View CV</a>
-        </nav>
-    </header>
-
-    <main id="main">
-
-        <!-- Intro -->
-        <section class="hero" aria-labelledby="hero-name">
-            <h1 id="hero-name">Alson Lam</h1>
-            <div class="hero-copy">
-                <p class="hero-lead">I'm a first-year Information Systems undergraduate at Singapore Management University, working with data analytics, machine learning and web development.</p>
-                <p class="hero-more">I started out in biomedical science and spent over a year at Singapore General Hospital's Research and Innovation Office, where I picked up a knack for automating workflows and simplifying messy processes.</p>
-                <div class="actions">
-                    <a class="button button-solid" href="cv/cv.html">View CV</a>
-                    <a class="button" href="https://www.linkedin.com/in/alsonlam/" target="_blank" rel="noopener">LinkedIn</a>
-                    <a class="button" href="https://github.com/alsonlhy" target="_blank" rel="noopener">GitHub</a>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Alson Lam | Information Systems at SMU</title>
+        <meta
+            name="description"
+            content="Alson Lam, Information Systems undergraduate at SMU. Data analytics, machine learning and web development, with a biomedical science background."
+        />
+        <meta name="theme-color" content="#fffaf6" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Alson Lam" />
+        <meta
+            property="og:description"
+            content="Information Systems undergraduate at SMU working with data analytics, machine learning and web development."
+        />
+        <meta property="og:url" content="https://alsonlhy.github.io/personal-website/" />
+        <meta property="og:image" content="https://alsonlhy.github.io/personal-website/images/alt%20personal%20picture.jpg" />
+        <link rel="icon" href="images/favicon.svg" type="image/svg+xml" />
+        <link rel="preload" href="fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin />
+        <link rel="preload" href="fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin />
+        <link rel="stylesheet" href="styles.css" />
+        <script src="js/site.js" defer></script>
+    </head>
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
+        <header class="nav">
+            <div class="nav-in">
+                <a class="name" href="#top">Alson Lam</a
+                ><button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+                <nav id="nav-links" aria-label="Main">
+                    <a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a
+                    ><a href="#leadership">Leadership</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a>
+                </nav>
+            </div>
+        </header>
+        <main id="main">
+            <section class="hero">
+                <div class="hero-in">
+                    <div class="copy">
+                        <h1>Hey there, I'm Alson!</h1>
+                        <p class="tagline">
+                            Information Systems @ SMU <span>&middot;</span> Data Analytics <span>&middot;</span> Web Development
+                        </p>
+                        <p class="lead">
+                            I'm a first-year Information Systems undergraduate at Singapore Management University with a Biomedical Science
+                            background. I spent over a year at Singapore General Hospital, where I picked up a knack for automating
+                            workflows and simplifying messy processes.
+                        </p>
+                        <div class="btns">
+                            <a class="btn" href="cv/cv.html">View CV</a
+                            ><a class="btn ghost" href="https://www.linkedin.com/in/alsonlam/" target="_blank" rel="noopener"
+                                ><svg class="i" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                                    /></svg
+                                >LinkedIn</a
+                            ><a class="btn ghost" href="https://github.com/alsonlhy" target="_blank" rel="noopener"
+                                ><svg class="i" aria-hidden="true" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"
+                                    /></svg
+                                >GitHub</a
+                            >
+                        </div>
+                    </div>
+                    <div class="pic">
+                        <img width="602" height="802" src="images/alson-snow.webp" alt="Alson on a ski slope, holding a snowboard" />
+                    </div>
                 </div>
-            </div>
-            <div class="skyline" id="skyline" aria-hidden="true"></div>
-            <img class="portrait" src="images/alson-snow.webp" width="602" height="802" alt="Alson standing on a ski slope in a black jacket, holding a snowboard upright" fetchpriority="high">
-            <div class="ground" aria-hidden="true"></div>
-        </section>
+            </section>
 
-        <!-- Skills -->
-        <section class="skills-band" id="skills" aria-labelledby="skills-title">
-            <div class="wrap">
-                <h2 id="skills-title">What I can do</h2>
-                <dl class="skills">
-                    <div><dt>Data</dt><dd>Python, SQL, R, Tableau, Excel and macros</dd></div>
-                    <div><dt>Web and apps</dt><dd>HTML, CSS, JavaScript, Swift, Git</dd></div>
-                    <div><dt>3D design</dt><dd>Tinkercad, SolidWorks</dd></div>
-                    <div><dt>Languages</dt><dd>English, Mandarin</dd></div>
-                </dl>
-            </div>
-        </section>
-
-        <!-- Experience and education -->
-        <section class="experience" id="experience" aria-labelledby="experience-title">
-            <div class="wrap">
-                <h2 id="experience-title">Experience</h2>
-                <p class="section-lead">Singapore General Hospital, Research and Innovation Office. I joined as an intern and stayed on as a senior associate.</p>
-                <ol class="rows">
-                    <li>
-                        <p class="when">May 2024 to Oct 2024</p>
+            <!-- Skills -->
+            <section id="skills" class="sec">
+                <div class="wrap">
+                    <h2>Skills</h2>
+                    <div class="skillset">
                         <div>
-                            <h3>Senior Associate, Agreements Team</h3>
-                            <p>Drafted and negotiated agreements with external parties, triaged incoming cases by urgency, and automated repetitive tasks with macros to cut manual work. Trained and mentored newcomers.</p>
-                        </div>
-                    </li>
-                    <li>
-                        <p class="when">Mar 2024 to May 2024</p>
-                        <div>
-                            <h3>Senior Associate, Grants Team</h3>
-                            <p>Worked across Research Office departments to keep grant administration and projects running smoothly.</p>
-                        </div>
-                    </li>
-                    <li>
-                        <p class="when">Mar 2023 to Feb 2024</p>
-                        <div>
-                            <h3>Clinical Innovation Engineer Intern</h3>
-                            <p>Matched technologists with clinicians to validate unmet clinical needs, ran device safety reviews, supported the SGH Innovation Grant calls, and 3D-printed prototype models.</p>
-                        </div>
-                    </li>
-                </ol>
-
-                <h2 class="second-title">Education</h2>
-                <ol class="rows">
-                    <li>
-                        <p class="when">Aug 2026 to 2030</p>
-                        <div>
-                            <h3>Singapore Management University</h3>
-                            <p>Bachelor of Science (Information Systems). In my first year, building foundations in programming, data management and business process analysis.</p>
-                        </div>
-                    </li>
-                    <li>
-                        <p class="when">Apr 2021 to Apr 2024</p>
-                        <div>
-                            <h3>Ngee Ann Polytechnic</h3>
-                            <p>Diploma in Biomedical Science. Biomedical research, laboratory techniques and healthcare innovation, with hands-on experience in clinical settings.</p>
-                        </div>
-                    </li>
-                    <li>
-                        <p class="when">2017 to 2020</p>
-                        <div>
-                            <h3>School of Science and Technology, Singapore</h3>
-                            <p>A science and technology curriculum built around project-based learning.</p>
-                        </div>
-                    </li>
-                </ol>
-            </div>
-        </section>
-
-        <!-- Projects: each card links out. To add one, copy an <li> and change the image, text and links. -->
-        <section class="projects" id="projects" aria-labelledby="projects-title">
-            <div class="wrap">
-                <h2 id="projects-title">Projects</h2>
-                <ul class="project-list">
-                    <li>
-                        <a class="project-image" href="projects/hdb-resale.html" tabindex="-1" aria-hidden="true"><img src="images/project-hdb.webp" width="1200" height="750" loading="lazy" alt=""></a>
-                        <h3><a href="projects/hdb-resale.html">HDB resale price predictor</a></h3>
-                        <p>Explored 226,175 HDB resale transactions, then trained a linear regression model to predict flat prices.</p>
-                        <p class="tools">Python, pandas, scikit-learn, Streamlit</p>
-                        <p class="project-links"><a href="https://github.com/alsonlhy/HDB-Resale-Analysis" target="_blank" rel="noopener">Code on GitHub</a></p>
-                    </li>
-                    <li>
-                        <a class="project-image" href="projects/singapore-cpi.html" tabindex="-1" aria-hidden="true"><img src="images/project-cpi.webp" width="1200" height="750" loading="lazy" alt=""></a>
-                        <h3><a href="projects/singapore-cpi.html">Singapore CPI analysis</a></h3>
-                        <p>Cleaned and merged ten years of consumer prices with the Consumer Price Index, then built a dashboard of the trends.</p>
-                        <p class="tools">Python, pandas, Tableau</p>
-                        <p class="project-links"><a href="https://github.com/alsonlhy/singapore-cpi-dashboard" target="_blank" rel="noopener">Code on GitHub</a></p>
-                    </li>
-                </ul>
-            </div>
-        </section>
-
-        <!-- Leadership -->
-        <section class="leadership" id="leadership" aria-labelledby="leadership-title">
-            <div class="wrap leadership-grid">
-                <div class="club">
-                    <h2 id="leadership-title">I manage a 140-member floorball club</h2>
-                    <p class="club-lead">King's Castle Floorball Club has two teams in the Singapore Floorball League. Since August 2025 I've handled the budget, sponsorships and venues, and organised about 12 games per team each season.</p>
-                    <h3>Before that, at Ngee Ann Polytechnic</h3>
-                    <dl>
-                        <div>
-                            <dt>President, NP Floorball Club</dt>
-                            <dd class="when">Jan 2023 to Jan 2024</dd>
-                            <dd>Led the men's and women's teams, captained the men's team at POL-ITE 2023, and drafted proposals to enter local and international competitions.</dd>
+                            <h3>Languages &amp; web</h3>
+                            <ul class="skills">
+                                <li><img src="icons/python.svg" width="28" height="28" alt="" /><span>Python</span></li>
+                                <li><img src="icons/sql.svg" width="28" height="28" alt="" /><span>SQL</span></li>
+                                <li><img src="icons/r.svg" width="28" height="28" alt="" /><span>R</span></li>
+                                <li><img src="icons/html.svg" width="28" height="28" alt="" /><span>HTML</span></li>
+                                <li><img src="icons/css.svg" width="28" height="28" alt="" /><span>CSS</span></li>
+                                <li><img src="icons/js.svg" width="28" height="28" alt="" /><span>JavaScript</span></li>
+                                <li><img src="icons/swift.svg" width="28" height="28" alt="" /><span>Swift</span></li>
+                            </ul>
                         </div>
                         <div>
-                            <dt>Secretary, NP Floorball Club</dt>
-                            <dd class="when">Nov 2021 to Dec 2022</dd>
-                            <dd>Supported the presidents, ran meetings, and kept the club's records, accounts and website.</dd>
+                            <h3>Tools</h3>
+                            <ul class="skills">
+                                <li>
+                                    <svg
+                                        class="i"
+                                        aria-hidden="true"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="2"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    >
+                                        <path d="M3 3v16a2 2 0 0 0 2 2h16" />
+                                        <path d="M18 17V9" />
+                                        <path d="M13 17V5" />
+                                        <path d="M8 17v-3" /></svg
+                                    ><span>Tableau</span>
+                                </li>
+                                <li>
+                                    <svg
+                                        class="i"
+                                        aria-hidden="true"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="2"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    >
+                                        <rect width="18" height="18" x="3" y="3" rx="2" ry="2" />
+                                        <line x1="3" x2="21" y1="9" y2="9" />
+                                        <line x1="3" x2="21" y1="15" y2="15" />
+                                        <line x1="9" x2="9" y1="9" y2="21" />
+                                        <line x1="15" x2="15" y1="9" y2="21" /></svg
+                                    ><span>Excel &amp; macros</span>
+                                </li>
+                                <li><img src="icons/git.svg" width="28" height="28" alt="" /><span>Git</span></li>
+                                <li>
+                                    <svg
+                                        class="i"
+                                        aria-hidden="true"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="2"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    >
+                                        <path
+                                            d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"
+                                        />
+                                        <path d="m3.3 7 8.7 5 8.7-5" />
+                                        <path d="M12 22V12" /></svg
+                                    ><span>Tinkercad</span>
+                                </li>
+                                <li>
+                                    <svg
+                                        class="i"
+                                        aria-hidden="true"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="2"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    >
+                                        <path d="m12.99 6.74 1.93 3.44" />
+                                        <path d="M19.136 12a10 10 0 0 1-14.271 0" />
+                                        <path d="m21 21-2.16-3.84" />
+                                        <path d="m3 21 8.02-14.26" />
+                                        <circle cx="12" cy="5" r="2" /></svg
+                                    ><span>SolidWorks</span>
+                                </li>
+                            </ul>
                         </div>
-                    </dl>
+                    </div>
                 </div>
-                <figure class="off-duty">
-                    <img src="images/alson-night.webp" width="1600" height="1200" loading="lazy" alt="Alson leaning on a wooden railing at night, with a lantern-lit hillside town and waterfall behind">
-                    <figcaption>Away from work and the court, I follow Formula 1 closely and enjoy learning new languages.</figcaption>
-                </figure>
-            </div>
-        </section>
+            </section>
 
-        <!-- Certificates -->
-        <section class="certificates" id="certificates" aria-labelledby="certificates-title">
-            <div class="wrap">
-                <h2 id="certificates-title">Certificates</h2>
-                <ul class="cert-list">
-                    <li>
-                        <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/UXOB0B688RSD" target="_blank" rel="noopener">Google Advanced Data Analytics</a>
-                        <span>Machine learning, predictive analytics, data visualisation</span>
-                        <span class="when">Aug 2025</span>
-                    </li>
-                    <li>
-                        <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/291UACGV7KTM" target="_blank" rel="noopener">Prompt Engineering, Vanderbilt University</a>
-                        <span>Generative AI, problem formulation, large language models</span>
-                        <span class="when">Apr 2025</span>
-                    </li>
-                    <li>
-                        <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/XF2A01WFX4YC" target="_blank" rel="noopener">Google Data Analytics</a>
-                        <span>SQL, data cleaning, data visualisation, data-driven decisions</span>
-                        <span class="when">Mar 2025</span>
-                    </li>
-                    <li>
-                        <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/DZLP2FXZ0NN4" target="_blank" rel="noopener">Google Project Management</a>
-                        <span>Risk management, stakeholder communication, budgeting</span>
-                        <span class="when">Mar 2025</span>
-                    </li>
-                    <li>
-                        <a href="https://www.coursera.org/account/accomplishments/specialization/certificate/QTWEQF1HZ6H5" target="_blank" rel="noopener">Basics of Web Development, University of Michigan</a>
-                        <span>HTML5, CSS, JavaScript, responsive web design</span>
-                        <span class="when">Mar 2025</span>
-                    </li>
-                </ul>
-            </div>
-        </section>
+            <!-- Experience and education -->
+            <section id="experience" class="sec tint">
+                <div class="wrap two">
+                    <div>
+                        <h2>Experience</h2>
+                        <ol class="timeline">
+                            <li>
+                                <p class="date">May 2024 – Oct 2024</p>
+                                <h4>Senior Associate, Agreements Team</h4>
+                                <p class="org">Singapore General Hospital</p>
+                                <p>
+                                    Drafted and negotiated agreements with external parties, triaged cases by urgency, and automated
+                                    repetitive tasks with macros.
+                                </p>
+                            </li>
+                            <li>
+                                <p class="date">Mar 2024 – May 2024</p>
+                                <h4>Senior Associate, Grants Team</h4>
+                                <p class="org">Singapore General Hospital</p>
+                                <p>Worked across Research Office departments to keep grant administration and projects running smoothly.</p>
+                            </li>
+                            <li>
+                                <p class="date">Mar 2023 – Feb 2024</p>
+                                <h4>Clinical Innovation Engineer Intern</h4>
+                                <p class="org">Singapore General Hospital</p>
+                                <p>
+                                    Matched technologists with clinicians to validate unmet clinical needs, ran device safety reviews and
+                                    3D-printed prototype models.
+                                </p>
+                            </li>
+                        </ol>
+                    </div>
+                    <div>
+                        <h2>Education</h2>
+                        <ol class="timeline">
+                            <li>
+                                <p class="date">Aug 2026 – 2030</p>
+                                <h4>Singapore Management University</h4>
+                                <p class="org">BSc (Information Systems)</p>
+                                <p>Building foundations in programming, data management and business process analysis.</p>
+                            </li>
+                            <li>
+                                <p class="date">Apr 2021 – Apr 2024</p>
+                                <h4>Ngee Ann Polytechnic</h4>
+                                <p class="org">Diploma in Biomedical Science</p>
+                                <p>Biomedical research and laboratory techniques, with hands-on experience in clinical settings.</p>
+                            </li>
+                            <li>
+                                <p class="date">2017 – 2020</p>
+                                <h4>School of Science and Technology, Singapore</h4>
+                                <p class="org">Secondary education</p>
+                                <p>A science and technology curriculum with project-based learning.</p>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </section>
 
-        <!-- Contact -->
-        <section class="contact" id="contact" aria-labelledby="contact-title">
-            <div class="wrap contact-grid">
-                <div>
-                    <h2 id="contact-title">Have a question or want to work together?</h2>
-                    <p>Send me a message here, or reach me directly.</p>
-                    <ul class="contact-links">
-                        <li><a href="mailto:alsonlamhongyao@gmail.com">alsonlamhongyao@gmail.com</a></li>
-                        <li><a href="https://www.linkedin.com/in/alsonlam/" target="_blank" rel="noopener">linkedin.com/in/alsonlam</a></li>
-                        <li><a href="https://github.com/alsonlhy" target="_blank" rel="noopener">github.com/alsonlhy</a></li>
+            <!-- Projects: copy an <article> to add one -->
+            <section id="projects" class="sec">
+                <div class="wrap">
+                    <h2>Projects</h2>
+                    <div class="cards">
+                        <article class="card project">
+                            <a
+                                class="shot"
+                                href="https://hdb-resale-analysis.streamlit.app/"
+                                target="_blank"
+                                rel="noopener"
+                                tabindex="-1"
+                                aria-hidden="true"
+                                ><img width="1165" height="658" src="images/hdb.webp" alt="" loading="lazy"
+                            /></a>
+                            <div class="in">
+                                <h3>HDB resale price predictor</h3>
+                                <p>
+                                    Explored 226,175 HDB resale transactions, then trained a linear regression model to predict flat prices.
+                                </p>
+                                <ul class="tags">
+                                    <li>Python</li>
+                                    <li>scikit-learn</li>
+                                    <li>Streamlit</li>
+                                </ul>
+                                <p class="links">
+                                    <a href="https://hdb-resale-analysis.streamlit.app/" target="_blank" rel="noopener"
+                                        >Open the app<svg
+                                            class="i"
+                                            aria-hidden="true"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            stroke-width="2"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                        >
+                                            <path d="M15 3h6v6" />
+                                            <path d="M10 14 21 3" />
+                                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg></a
+                                    ><a href="https://github.com/alsonlhy/HDB-Resale-Analysis" target="_blank" rel="noopener"
+                                        >Code on GitHub</a
+                                    >
+                                </p>
+                            </div>
+                        </article>
+                        <article class="card project">
+                            <a
+                                class="shot"
+                                href="https://public.tableau.com/app/profile/alson.lam/viz/SGpricevsCPi/Dashboard3"
+                                target="_blank"
+                                rel="noopener"
+                                tabindex="-1"
+                                aria-hidden="true"
+                                ><img width="1198" height="597" src="images/cpi.webp" alt="" loading="lazy"
+                            /></a>
+                            <div class="in">
+                                <h3>Singapore CPI analysis</h3>
+                                <p>
+                                    Cleaned and merged ten years of consumer prices with the Consumer Price Index, then built a dashboard of
+                                    the trends.
+                                </p>
+                                <ul class="tags">
+                                    <li>Python</li>
+                                    <li>pandas</li>
+                                    <li>Tableau</li>
+                                </ul>
+                                <p class="links">
+                                    <a
+                                        href="https://public.tableau.com/app/profile/alson.lam/viz/SGpricevsCPi/Dashboard3"
+                                        target="_blank"
+                                        rel="noopener"
+                                        >Open the dashboard<svg
+                                            class="i"
+                                            aria-hidden="true"
+                                            viewBox="0 0 24 24"
+                                            fill="none"
+                                            stroke="currentColor"
+                                            stroke-width="2"
+                                            stroke-linecap="round"
+                                            stroke-linejoin="round"
+                                        >
+                                            <path d="M15 3h6v6" />
+                                            <path d="M10 14 21 3" />
+                                            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg></a
+                                    ><a href="https://github.com/alsonlhy/singapore-cpi-dashboard" target="_blank" rel="noopener"
+                                        >Code on GitHub</a
+                                    >
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Leadership -->
+            <section id="leadership" class="sec tint">
+                <div class="wrap lead-grid">
+                    <div>
+                        <h2>Leadership</h2>
+                        <ol class="timeline">
+                            <li>
+                                <p class="date">Aug 2025 – Present</p>
+                                <h4>Club Manager, King's Castle Floorball Club</h4>
+                                <p>
+                                    Managing a 140-member club with two Singapore Floorball League teams. I handle budgeting, sponsorships
+                                    and venues, and organise about 12 games per team each season.
+                                </p>
+                            </li>
+                            <li>
+                                <p class="date">Jan 2023 – Jan 2024</p>
+                                <h4>President, NP Floorball Club</h4>
+                                <p>Led the men's and women's teams and captained the men's team at POL&#8209;ITE 2023.</p>
+                            </li>
+                            <li>
+                                <p class="date">Nov 2021 – Dec 2022</p>
+                                <h4>Secretary, NP Floorball Club</h4>
+                                <p>Ran meetings and kept the club's records, accounts and website.</p>
+                            </li>
+                        </ol>
+                    </div>
+                    <figure>
+                        <img
+                            width="1600"
+                            height="1200"
+                            src="images/alson-night.webp"
+                            alt="Alson by a railing at night, with a lantern-lit hillside town behind"
+                            loading="lazy"
+                            style="object-position: 10% 50%"
+                        />
+                        <figcaption>
+                            Outside of academics, I follow Formula 1 closely and enjoy learning new languages. I speak English and Mandarin.
+                        </figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <!-- Certificates: copy an <li> to add one -->
+            <section id="certificates" class="sec">
+                <div class="wrap">
+                    <h2>Certificates</h2>
+                    <ul class="certs">
+                        <li class="card">
+                            <span class="logo"><img width="160" height="160" src="images/google.webp" alt="" /></span>
+                            <div>
+                                <h3>Google Advanced Data Analytics</h3>
+                                <p>Google, Aug 2025</p>
+                            </div>
+                            <a
+                                href="https://www.coursera.org/account/accomplishments/specialization/UXOB0B688RSD"
+                                target="_blank"
+                                rel="noopener"
+                                aria-label="View credential: Google Advanced Data Analytics"
+                                >View<svg
+                                    class="i"
+                                    aria-hidden="true"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path d="M15 3h6v6" />
+                                    <path d="M10 14 21 3" />
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg
+                            ></a>
+                        </li>
+                        <li class="card">
+                            <span class="logo"><img width="320" height="99" src="images/vanderbilt.webp" alt="" /></span>
+                            <div>
+                                <h3>Prompt Engineering</h3>
+                                <p>Vanderbilt University, Apr 2025</p>
+                            </div>
+                            <a
+                                href="https://www.coursera.org/account/accomplishments/specialization/291UACGV7KTM"
+                                target="_blank"
+                                rel="noopener"
+                                aria-label="View credential: Prompt Engineering"
+                                >View<svg
+                                    class="i"
+                                    aria-hidden="true"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path d="M15 3h6v6" />
+                                    <path d="M10 14 21 3" />
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg
+                            ></a>
+                        </li>
+                        <li class="card">
+                            <span class="logo"><img width="160" height="160" src="images/google.webp" alt="" /></span>
+                            <div>
+                                <h3>Google Data Analytics</h3>
+                                <p>Google, Mar 2025</p>
+                            </div>
+                            <a
+                                href="https://www.coursera.org/account/accomplishments/specialization/XF2A01WFX4YC"
+                                target="_blank"
+                                rel="noopener"
+                                aria-label="View credential: Google Data Analytics"
+                                >View<svg
+                                    class="i"
+                                    aria-hidden="true"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path d="M15 3h6v6" />
+                                    <path d="M10 14 21 3" />
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg
+                            ></a>
+                        </li>
+                        <li class="card">
+                            <span class="logo"><img width="160" height="160" src="images/google.webp" alt="" /></span>
+                            <div>
+                                <h3>Google Project Management</h3>
+                                <p>Google, Mar 2025</p>
+                            </div>
+                            <a
+                                href="https://www.coursera.org/account/accomplishments/specialization/DZLP2FXZ0NN4"
+                                target="_blank"
+                                rel="noopener"
+                                aria-label="View credential: Google Project Management"
+                                >View<svg
+                                    class="i"
+                                    aria-hidden="true"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path d="M15 3h6v6" />
+                                    <path d="M10 14 21 3" />
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg
+                            ></a>
+                        </li>
+                        <li class="card">
+                            <span class="logo"><img width="320" height="63" src="images/michigan.webp" alt="" /></span>
+                            <div>
+                                <h3>Basics of Web Development</h3>
+                                <p>University of Michigan, Mar 2025</p>
+                            </div>
+                            <a
+                                href="https://www.coursera.org/account/accomplishments/specialization/QTWEQF1HZ6H5"
+                                target="_blank"
+                                rel="noopener"
+                                aria-label="View credential: Basics of Web Development"
+                                >View<svg
+                                    class="i"
+                                    aria-hidden="true"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                >
+                                    <path d="M15 3h6v6" />
+                                    <path d="M10 14 21 3" />
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></svg
+                            ></a>
+                        </li>
                     </ul>
                 </div>
-                <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
-                    <input type="hidden" name="access_key" value="a71a63d4-acf0-45ec-9a85-38b2237ba2a3">
-                    <input type="hidden" name="from_name" value="Portfolio Website">
-                    <input type="checkbox" name="botcheck" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
-                    <div class="input-group">
-                        <label for="contact-name">Name</label>
-                        <input type="text" id="contact-name" name="name" autocomplete="name" required aria-describedby="error-name">
-                        <p class="error" id="error-name"></p>
-                    </div>
-                    <div class="input-group">
-                        <label for="contact-email">Email</label>
-                        <input type="email" id="contact-email" name="email" autocomplete="email" required aria-describedby="error-email">
-                        <p class="error" id="error-email"></p>
-                    </div>
-                    <div class="input-group">
-                        <label for="contact-message">Message</label>
-                        <textarea id="contact-message" name="message" rows="5" required aria-describedby="error-message"></textarea>
-                        <p class="error" id="error-message"></p>
-                    </div>
-                    <button class="button button-lamp" type="submit">Send message</button>
-                    <p class="form-status" id="form-status" role="status"></p>
-                </form>
-            </div>
-            <div class="skyline skyline-night" id="skyline-night" aria-hidden="true"></div>
-        </section>
-    </main>
+            </section>
 
-    <footer>
-        <p>&copy; <span id="year">2026</span> Alson Lam</p>
-        <a href="#top">Back to top</a>
-    </footer>
-</body>
+            <!-- Contact -->
+            <section id="contact" class="sec tint">
+                <div class="wrap">
+                    <div class="contact">
+                        <div>
+                            <h2>Contact me</h2>
+                            <p class="lead">Have a question or want to work together?</p>
+                            <p class="reach">
+                                <a href="mailto:alsonlamhongyao@gmail.com"
+                                    ><svg
+                                        class="i"
+                                        aria-hidden="true"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="2"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                    >
+                                        <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                                        <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+                                    >alsonlamhongyao@gmail.com</a
+                                >
+                            </p>
+                        </div>
+                        <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                            <input type="hidden" name="access_key" value="a71a63d4-acf0-45ec-9a85-38b2237ba2a3" />
+                            <input type="hidden" name="from_name" value="Portfolio Website" />
+                            <input
+                                type="checkbox"
+                                name="botcheck"
+                                class="visually-hidden"
+                                tabindex="-1"
+                                autocomplete="off"
+                                aria-hidden="true"
+                            />
+                            <div class="pair">
+                                <div class="field">
+                                    <label for="contact-name">Name</label
+                                    ><input
+                                        type="text"
+                                        id="contact-name"
+                                        name="name"
+                                        autocomplete="name"
+                                        required
+                                        aria-describedby="error-name"
+                                    />
+                                    <p class="error" id="error-name"></p>
+                                </div>
+                                <div class="field">
+                                    <label for="contact-email">Email</label
+                                    ><input
+                                        type="email"
+                                        id="contact-email"
+                                        name="email"
+                                        autocomplete="email"
+                                        required
+                                        aria-describedby="error-email"
+                                    />
+                                    <p class="error" id="error-email"></p>
+                                </div>
+                            </div>
+                            <div class="field">
+                                <label for="contact-message">Message</label
+                                ><textarea
+                                    id="contact-message"
+                                    name="message"
+                                    rows="5"
+                                    required
+                                    aria-describedby="error-message"
+                                ></textarea>
+                                <p class="error" id="error-message"></p>
+                            </div>
+                            <button class="btn" type="submit">Send message</button>
+                            <p class="form-status" id="form-status" role="status"></p>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="wrap">
+                <p>&copy; <span id="year">2026</span> Alson Lam</p>
+                <a href="#top">Back to top</a>
+            </div>
+        </footer>
+    </body>
 </html>

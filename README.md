@@ -6,22 +6,17 @@ A single-page portfolio in plain HTML, CSS and JavaScript. There is no build ste
 
 ## What's on the site
 
-- `index.html` is the portfolio: skills, experience, education, projects, leadership, certificates and contact.
-- `projects/` has one page per project, linked from the project cards:
-  - **HDB resale price predictor**: my [HDB regression model](https://github.com/alsonlhy/HDB-Resale-Analysis) running in the browser.
-  - **Singapore CPI analysis**: hawker prices from 2014 to 2024, from my [CPI project](https://github.com/alsonlhy/singapore-cpi-dashboard).
+`index.html` is the whole portfolio: skills, experience, education, projects, leadership, certificates and contact. Projects are cards that link out to the live app, the dashboard and the code.
 
 ## Files
 
 | File | What it holds |
 | --- | --- |
-| `index.html` | The main page and its text |
-| `projects/` | The project pages |
-| `styles.css` | Colours (at the top, in `:root`), type and layout |
-| `js/site.js` | Skyline drawing, menu and contact form |
-| `js/projects.js` | The demos on the project pages |
-| `js/data.js` | Model coefficients and hawker prices |
-| `fonts/` | Anybody and Hanken Grotesk, with their licences |
+| `index.html` | The page and its text |
+| `styles.css` | Colours (in `:root`), type and layout |
+| `js/site.js` | Phone menu, active menu link and contact form |
+| `images/`, `icons/` | Photos, logos and skill icons ([Devicon](https://devicon.dev/), MIT; [Lucide](https://lucide.dev/), ISC; [Simple Icons](https://simpleicons.org/), CC0) |
+| `fonts/` | Poppins, with its licence |
 | `cv/cv.html` | CV page, and the source for `cv/Alson_Lam_CV.pdf` |
 
 ## Run it locally
@@ -35,7 +30,7 @@ Then open http://localhost:8000.
 ## Update it
 
 - **Text**: edit `index.html`.
-- **Colours**: change the variables at the top of `styles.css`.
-- **HDB model**: after retraining, copy the new intercept and coefficients into `js/data.js`.
-- **New project**: copy an `<li>` in the Projects section of `index.html`, then change the image, text and links.
+- **Colours**: change the variables in `:root` near the top of `styles.css`.
+- **New project**: copy an `<article>` in the Projects section of `index.html`, then change the image, text and links.
+- **New certificate**: copy an `<li>` in the Certificates section.
 - **Contact form**: replace the Web3Forms `access_key` in `index.html`.

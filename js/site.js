@@ -3,23 +3,10 @@
 
     const $ = id => document.getElementById(id);
 
-    /* Skyline: a drawing of HDB blocks, by day at the top and by night at the bottom */
-
-    const heights = [58, 74, 74, 50, 66, 88, 88, 62, 46, 70, 54, 80, 96, 68, 68, 52, 76, 60, 90, 72, 48, 84, 84, 100];
-    [$('skyline'), $('skyline-night')].forEach(root => {
-        heights.forEach((height, i) => {
-            const block = document.createElement('span');
-            block.className = `block paint-${i * 3 % 5}`;
-            block.style.setProperty('--h', height / 100);
-            block.style.setProperty('--i', i);
-            root.append(block);
-        });
-    });
-
     /* Navigation */
 
     (function navigation() {
-        const nav = document.querySelector('.site-nav');
+        const nav = document.querySelector('.nav');
         const toggle = nav.querySelector('.nav-toggle');
         const links = [...nav.querySelectorAll('nav a[href^="#"]')];
         const setOpen = open => {
