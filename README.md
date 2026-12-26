@@ -19,6 +19,7 @@ A single-page portfolio in plain HTML, CSS and JavaScript. There is no build ste
 | `fonts/` | Poppins, with its licence |
 | `cv/Alson_Lam_CV.pdf` | CV download, exported from "Alson Lam – Resume (Website)" in Google Docs |
 | `cv/cv.html` | The same CV as a web page. Update both together |
+| `CLAUDE.md` | Rules for content, design, the CV and Git when changing the site |
 
 ## Run it locally
 
