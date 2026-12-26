@@ -17,7 +17,8 @@ A single-page portfolio in plain HTML, CSS and JavaScript. There is no build ste
 | `js/site.js` | Phone menu, active menu link and contact form |
 | `images/`, `icons/` | Photos, logos and skill icons ([Devicon](https://devicon.dev/), MIT; [Lucide](https://lucide.dev/), ISC; [Simple Icons](https://simpleicons.org/), CC0) |
 | `fonts/` | Poppins, with its licence |
-| `cv/cv.html` | CV page, and the source for `cv/Alson_Lam_CV.pdf` |
+| `cv/Alson_Lam_CV.pdf` | CV download, exported from "Alson Lam – Resume (Website)" in Google Docs |
+| `cv/cv.html` | The same CV as a web page. Update both together |
 
 ## Run it locally
 
